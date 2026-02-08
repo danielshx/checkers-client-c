@@ -1,0 +1,116 @@
+# ===================================
+# Systempraktikum - .gitignore
+# ===================================
+
+# === Build-Artefakte (C-Projekt) ===
+# Objektdateien
+*.o
+
+# Ausführbare Datei (unser Target)
+sysprak-client
+
+# Libraries
+*.a
+*.lib
+
+# Debug-Dateien
+*.dSYM/
+*.su
+*.idb
+*.pdb
+
+# === IDE und Editor-Dateien ===
+# VS Code
+.vscode/
+*.code-workspace
+
+# CLion / IntelliJ
+.idea/
+
+# Vim
+*.swp
+*.swo
+*~
+
+# Emacs
+*~
+\#*\#
+/.emacs.desktop
+/.emacs.desktop.lock
+*.elc
+
+# === System-spezifische Dateien ===
+# MacOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Linux
+*~
+
+# === Temporäre Dateien ===
+# Backup-Dateien
+*.bak
+*.backup
+*.tmp
+*.temp
+
+# Core Dumps
+core
+core.*
+vgcore.*
+
+# === Logs und Debug-Output ===
+*.log
+debug.txt
+output.txt
+
+# === Shared Memory und IPC ===
+# (Falls mal temporäre IPC-Dateien entstehen)
+/tmp/
+*.ipc
+
+# === Make-spezifisch ===
+# Dependency-Dateien (falls generiert)
+*.d
+
+# === WSL/Docker (optional) ===
+# Falls du Docker verwendest
+.dockerignore
+Dockerfile.local
+
+# === Persönliche Test-Dateien ===
+# Test-Konfigurationen (aber client.conf bleibt!)
+test_*.conf
+my_*.conf
+
+# Test-Ausgaben
+test_output/
+debug_output/
+
+# === Valgrind-Output ===
+valgrind-*.log
+massif.out.*
+
+# === Archive/Backups ===
+*.tar.gz
+*.zip
+*.7z
+*.rar
+
+# === GDB-Dateien ===
+.gdb_history
+
+# ===================================
+# WICHTIG: Diese Dateien COMMITTEN:
+# - *.c (Quellcode)
+# - *.h (Header-Dateien)  
+# - Makefile
+# - client.conf
+# - README.md
+# ===================================
